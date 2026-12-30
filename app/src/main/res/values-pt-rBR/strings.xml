@@ -29,4 +29,45 @@
     <!-- Indicador de status -->
     <string name="banner_connecting">Conectando…</string>
     <string name="banner_listening">Ouvindo…</string>
-</resources>
+<string name="banner_thinking">Pensando…</string>
+    <string name="banner_speaking">Falando…</string>
+    <string name="banner_error">Ocorreu um erro</string>
+    <string name="banner_listening_press_to_stop">Ouvindo… pressione para parar</string>
+    <string name="banner_navigating">Navegando para %1$s</string>
+    <string name="banner_opening_app">Abrindo %1$s</string>
+    <string name="banner_closing_app">Fechando %1$s</string>
+    <string name="banner_tyres">Lendo a pressão dos pneus</string>
+    <string name="banner_playing">Reproduzindo: %1$s</string>
+    <string name="banner_playing_favorites">Reproduzindo seus favoritos</string>
+    <string name="banner_playing_playlists">Reproduzindo suas playlists</string>
+    <string name="banner_outside_temperature">Lendo a temperatura externa</string>
+    <string name="banner_inside_temperature">Lendo a temperatura interna</string>
+    <string name="banner_air_quality">Lendo a qualidade do ar</string>
+    <string name="banner_volume">Lendo o volume</string>
+    <string name="banner_passenger_open">Abrindo %1$s na tela do passageiro</string>
+    <string name="banner_passenger_close">Fechando aplicativos na tela do passageiro</string>
+    <string name="banner_passenger_home">Tela do passageiro: início</string>
+    <string name="banner_passenger_back">Tela do passageiro: voltar</string>
+    <string name="banner_passenger_screen_off">Desligando a tela do passageiro</string>
+    <string name="banner_passenger_screen_on">Ligando a tela do passageiro</string>
+    <string name="banner_passenger_status">Verificando a tela do passageiro</string>
+    <string name="banner_passenger_brightness">Ajustando o brilho da tela do passageiro</string>
+    <string name="banner_cluster_open">Exibindo %1$s no painel de instrumentos</string>
+    <string name="banner_cluster_close">Devolvendo o controle do painel de instrumentos</string>
+    <string name="banner_cluster_status">Verificando o painel de instrumentos</string>
+    <string name="banner_speak_outside">Falando fora do carro</string>
+    <string name="banner_live">Transmissão ao vivo fora do carro</string>
+    <string name="banner_live_press_to_stop">Pressione o botão do microfone para parar</string>
+    <string name="live_err_route">Não foi possível mudar para o alto-falante externo</string>
+    <string name="live_err_feedback">Interrompido: o microfone captou o alto-falante externo.</string>
+    <string name="live_choice_music_paused">Pausada</string>
+    <string name="live_choice_music_outside">Fora do carro</string>
+    <string name="live_choice_music_inside">Dentro do carro</string>
+    <string name="live_stopped_time">A transmissão ao vivo foi interrompida após um minuto</string>
+    <string name="banner_play_sound_outside">Reproduzindo um som fora do carro</string>
+    <string name="banner_drive_mode">Modo de condução: %1$s</string>
+    <string name="banner_remember">Memorizando isso</string>
+    <string name="banner_forget">Esquecendo isso</string>
+    <string name="banner_media">Mídia: %1$s</string>
+    <string name="media_play">reproduzir</string>
+    </resources>
