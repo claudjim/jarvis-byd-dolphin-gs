@@ -1,1 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">BYD Assistant NG</string>
+    <string name="wheel_key_service_name">Botão do volante do BYD Assistant NG</string>
+    <string name="wheel_key_service_description">Permite que o BYD Assistant NG comece a ouvir quando você pressiona o botão do microfone no volante. Ele monitora apenas esse botão; não lê a tela nem qualquer texto digitado por você.</string>
 
+    <!-- Ações compartilhadas -->
+    <string name="action_back">Voltar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_enable">Ativar</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_clear">Limpar</string>
+    <string name="action_share">Compartilhar</string>
+    <string name="action_change">Alterar</string>
+    <string name="action_open">Abrir</string>
+    <string name="action_close">Fechar</string>
+    <string name="action_add">Adicionar</string>
+    <string name="action_manage">Gerenciar</string>
+
+    <!-- Tela inicial -->
+    <string name="home_settings">Configurações</string>
+    <string name="home_vehicle_armed">Controle do veículo habilitado</string>
+    <string name="home_talk">Conversar</string>
+    <string name="home_tap_to_talk">Toque para falar</string>
+    <string name="home_connecting">Conectando…</string>
+    <string name="home_listening">Ouvindo… toque para encerrar</string>
+    <string name="home_thinking">Pensando…</string>
+
+    <!-- Indicador de status -->
+    <string name="banner_connecting">Conectando…</string>
+    <string name="banner_listening">Ouvindo…</string>
+</resources>
