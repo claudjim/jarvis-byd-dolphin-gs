@@ -166,8 +166,6 @@
     <string name="car_voice_turn_off">Desativar</string>
     <string name="car_voice_turn_on">Reativar</string>
     <string name="car_voice_working">Processando…</string>
-    <string name="car_voice_confirm_title">Desativar o assistente de voz da BYD?</string>
-    <string name="car_voice_confirm_body">Isso desativa o assistente de voz original do carro, que deixará de responder ao botão do microfone no volante. Os comandos de voz originais também deixarão de funcionar até que você o reative aqui. Nada será desinstalado.</string>
     <string name="car_voice_failed">Não foi possível alterar essa configuração. É necessário ativar a depuração ADB nesta central multimídia.</string>
     <string name="wheel_conflict_note">Se outro aplicativo, como um mapeador de botões, já utiliza esse botão, remova a associação nele. Caso contrário, os dois aplicativos poderão reagir ao mesmo comando.</string>
     <string name="wheel_failure_hint">Não foi possível ativar automaticamente. É necessário habilitar a depuração ADB nesta central multimídia e tocar em Permitir na mensagem "Permitir depuração USB?" do carro. Como alternativa, execute uma vez em um computador: adb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS e tente novamente.</string>
