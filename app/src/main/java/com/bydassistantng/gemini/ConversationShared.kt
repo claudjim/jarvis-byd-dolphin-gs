@@ -335,10 +335,11 @@ fun voiceAssistantSystemPrompt(
     // A fixed language is a firm rule and is said twice (here and again at the very end): a model that listens in many
     // languages, and was told only once, tends to answer in whichever it heard, which an unclear word can make the wrong one.
     val languageInstruction = when (language) {
-        AssistantLanguage.AUTO -> "Always reply exclusively in Brazilian Portuguese (pt-BR), regardless of the language the user speaks or the language detected. Use natural Brazilian Portuguese in every reply."
-            "Always reply in English. This is a firm rule: whatever language the user speaks, or seems to speak " +
-                "(Arabic, Russian, Polish, Indonesian, Spanish, anything else), your reply is in English."
-        AssistantLanguage.ARABIC ->
+    AssistantLanguage.AUTO -> "Always reply exclusively in Brazilian Portuguese (pt-BR), regardless of the language the user speaks or the language detected. Use natural Brazilian Portuguese in every reply."
+    AssistantLanguage.ENGLISH ->
+        "Always reply in English. This is a firm rule: whatever language the user speaks, or seems to speak " +
+            "(Arabic, Russian, Polish, Indonesian, Spanish, anything else), your reply is in English."
+    AssistantLanguage.ARABIC ->
             "Always reply in Arabic. This is a firm rule: whatever language the user speaks, or seems to speak " +
                 "(English, Russian, Polish, Indonesian, Spanish, anything else), your reply is in Arabic."
         AssistantLanguage.RUSSIAN ->
