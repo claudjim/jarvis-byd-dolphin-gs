@@ -148,6 +148,7 @@
     <string name="car_voice_title">Assistente de voz da BYD</string>
     <string name="car_voice_on">Ativado. O botão do microfone no volante também aciona o assistente original do carro, permitindo que os dois assistentes sejam iniciados ao mesmo tempo. Desative para deixar o botão exclusivamente para este aplicativo.</string>
     <string name="car_voice_banner">O assistente de voz da BYD ainda está ativado e responde ao pressionar o botão do microfone no volante. Desative-o para obter a melhor experiência.</string>
+    <string name="car_voice_keep">Manter o assistente da BYD</string>
     <string name="car_voice_also_off">Ao ativar esta opção, o assistente da BYD também será desativado.</string>
     <string name="car_voice_off">Desativado. O botão do microfone no volante fica reservado para este aplicativo. Você pode reativar o assistente original aqui.</string>
     <string name="car_voice_turn_off">Desativar</string>
