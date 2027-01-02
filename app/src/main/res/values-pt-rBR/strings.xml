@@ -222,6 +222,16 @@
     <string name="api_key_none">Nenhuma chave salva — o assistente ainda não pode se comunicar com o Gemini.</string>
     <string name="api_key_new_label">Nova chave de API</string>
     <string name="updates_title">Atualizações</string>
+    <string name="favorite_place_locating">Localizando a posição do carro…</string>
+    <string name="favorite_place_location_denied">O acesso à localização precisa não foi permitido. Digite o endereço ou permita o acesso à localização precisa para este aplicativo nas configurações do carro.</string>
+    <string name="favorite_place_location_unavailable">A localização do carro não está disponível no momento. Tente novamente em instantes ou digite o endereço.</string>
+    <string name="favorite_place_name_taken">Já existe um lugar salvo com este nome.</string>
+    <string name="favorite_place_full">O número máximo de lugares que podem ser salvos é %1$d.</string>
+    <string name="favorite_place_suggest_home">Casa</string>
+    <string name="favorite_place_suggest_work">Trabalho</string>
+    <string name="action_delete">Excluir</string>
+    <string name="banner_saving_place">Salvando este lugar como %1$s</string>
+    <string name="live_limit_title">Limite de tempo da transmissão ao vivo</string>
     <string name="api_key_get_text">Para gerar sua chave no Google AI Studio, %1$s.</string>
     <string name="api_key_get_link">clique aqui</string>
     <string name="open_with">Abrir com</string>
