@@ -192,7 +192,7 @@ class AssistantSetupTest {
     @Test
     fun thePromptTellsTheModelWhatTheUserSpeaksAndAsksAbout() {
         val prompt = voiceAssistantSystemPrompt(AssistantLanguage.AUTO)
-        assertTrue(prompt.contains("in any dialect"))
+        assertTrue(prompt.contains("regional accents and colloquial speech"))
         assertTrue(prompt.contains("massage"))
         assertTrue(prompt.contains("open_app") && prompt.contains("media_control"))
     }
@@ -207,8 +207,8 @@ class AssistantSetupTest {
             assertTrue(shortPrompt.contains("every reply is in $name"))
         }
         val auto = voiceAssistantSystemPrompt(AssistantLanguage.AUTO, conversation = true)
-        assertFalse(auto.contains("Always reply in"))
-        assertFalse(auto.contains("Remember: every reply"))
+        assertTrue(auto, auto.contains("Always reply exclusively in Brazilian Portuguese (pt-BR)"))
+        assertTrue(auto, auto.endsWith("Never switch to English or another language, even if the user speaks it."))
     }
 
     @Test
@@ -227,7 +227,6 @@ class AssistantSetupTest {
         assertEquals(true, ReplyLanguage.matches(AssistantLanguage.RUSSIAN, "Хорошо, окно открыто. BYD"))
         assertEquals(false, ReplyLanguage.matches(AssistantLanguage.RUSSIAN, "Okay, the window is open."))
         assertEquals(false, ReplyLanguage.matches(AssistantLanguage.RUSSIAN, "تمام، فتحت النافذة"))
-        // Russian is not English, and not Arabic.
         assertEquals(false, ReplyLanguage.matches(AssistantLanguage.ENGLISH, "Сейчас час дня"))
         assertEquals(false, ReplyLanguage.matches(AssistantLanguage.ARABIC, "Сейчас час дня"))
         assertNull(ReplyLanguage.matches(AssistantLanguage.RUSSIAN, "..."))
@@ -255,20 +254,18 @@ class AssistantSetupTest {
     @Test
     fun aPolishReplyIsOnlyRuledOutByAnotherScript() {
         assertEquals(true, ReplyLanguage.matches(AssistantLanguage.POLISH, "Dobrze, okno jest otwarte. BYD"))
-        // A short Polish reply may have no accented letter at all, so Latin text is never proved wrong.
         assertEquals(true, ReplyLanguage.matches(AssistantLanguage.POLISH, "Dobrze."))
         assertEquals(false, ReplyLanguage.matches(AssistantLanguage.POLISH, "Хорошо, окно открыто"))
         assertEquals(false, ReplyLanguage.matches(AssistantLanguage.POLISH, "تمام، فتحت النافذة"))
-        // Polish is not English: its accented letters show.
         assertEquals(false, ReplyLanguage.matches(AssistantLanguage.ENGLISH, "Zamknąłem okno"))
         assertNull(ReplyLanguage.matches(AssistantLanguage.POLISH, "..."))
     }
 
     @Test
-    fun theAutomaticLanguageNamesRussianAmongTheOnesItFollows() {
+    fun theAutomaticLanguageUsesBrazilianPortuguese() {
         val auto = voiceAssistantSystemPrompt(AssistantLanguage.AUTO)
-        assertTrue(auto, auto.contains("English, Arabic, Russian, Polish or Indonesian"))
-        assertTrue(auto, auto.contains("speaks Arabic (in any dialect), Russian, Polish, Indonesian and English"))
+        assertTrue(auto, auto.contains("Always reply exclusively in Brazilian Portuguese (pt-BR)"))
+        assertTrue(auto, auto.contains("The user speaks Brazilian Portuguese (pt-BR)"))
     }
 
     @Test
@@ -276,6 +273,8 @@ class AssistantSetupTest {
         val russian = voiceAssistantSystemPrompt(AssistantLanguage.RUSSIAN, dialect = ArabicDialect.GULF)
         assertFalse(russian.contains("Gulf Arabic"))
     }
+
+   
 
     @Test
     fun theMusicLineIsInThePromptOnlyWhenAskedFor() {
