@@ -308,7 +308,7 @@ const val END_CONVERSATION_FUNCTION = "end_conversation"
 private val endConversationDeclaration = GeminiFunctionDeclaration(
     name = END_CONVERSATION_FUNCTION,
     description = "End the voice conversation: stop listening. Call this when the user says they are finished — " +
-        "e.g. stop, that's all, thanks, goodbye, cancel — in English, Arabic, Russian, Polish or Indonesian (e.g. sudah, cukup, itu saja, terima kasih, selesai, batal).",
+    "e.g. pare, chega, acabou, é só isso, obrigado, tchau, cancelar, pode parar ou encerre a conversa — in Brazilian Portuguese (pt-BR).",
 )
 
 /** Shared system prompt for both the classic and Live conversation paths. [conversation] is the Live
@@ -335,8 +335,7 @@ fun voiceAssistantSystemPrompt(
     // A fixed language is a firm rule and is said twice (here and again at the very end): a model that listens in many
     // languages, and was told only once, tends to answer in whichever it heard, which an unclear word can make the wrong one.
     val languageInstruction = when (language) {
-        AssistantLanguage.AUTO -> "Reply in whichever language the user spoke — English, Arabic, Russian, Polish or Indonesian."
-        AssistantLanguage.ENGLISH ->
+        AssistantLanguage.AUTO -> "Always reply exclusively in Brazilian Portuguese (pt-BR), regardless of the language the user speaks or the language detected. Use natural Brazilian Portuguese in every reply."
             "Always reply in English. This is a firm rule: whatever language the user speaks, or seems to speak " +
                 "(Arabic, Russian, Polish, Indonesian, Spanish, anything else), your reply is in English."
         AssistantLanguage.ARABIC ->
@@ -353,7 +352,7 @@ fun voiceAssistantSystemPrompt(
                 "(English, Arabic, Russian, Polish, Malay, anything else), your reply is in Indonesian."
     }
     val languageReminder = when (language) {
-        AssistantLanguage.AUTO -> ""
+        AssistantLanguage.AUTO -> " Remember: every reply must be exclusively in Brazilian Portuguese (pt-BR). Never switch to English or another language, even if the user speaks it."
         AssistantLanguage.ENGLISH ->
             " Remember: every reply is in English, whatever language you think you heard. If you could not make out " +
                 "what was said, ask the user in English to say it again."
@@ -386,8 +385,8 @@ fun voiceAssistantSystemPrompt(
     // The speech recognizer behind the Live API can't be told which language to expect (the native-audio
     // models choose it themselves), so say it here: what this user speaks, and what they mostly ask about,
     // so an unclear word is heard as the car command it most likely was.
-    val listeningHint = " The user speaks Arabic (in any dialect), Russian, Polish, Indonesian and English, and sometimes mixes " +
-        "them in one sentence. Most requests are about the car — windows, seats (heating, ventilation, massage), " +
+    val listeningHint = " The user speaks Brazilian Portuguese (pt-BR), including natural Brazilian expressions, " +
+        "regional accents and colloquial speech. Most requests are about the car — windows, seats (heating, ventilation, massage), " +
         "the fridge, the A/C, lights, tyre pressure, navigation, music — so when a word is unclear, prefer the reading that is a " +
         "car or assistant request over an unrelated phrase."
     val searchInstruction = if (webSearch) {
