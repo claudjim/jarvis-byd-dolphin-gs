@@ -284,6 +284,16 @@
     <string name="update_err_rate_limited">O GitHub está limitando as solicitações neste momento. Tente novamente daqui a pouco.</string>
     <string name="update_err_server">O GitHub respondeu com um erro (%1$s). Tente novamente mais tarde.</string>
     <string name="update_err_bad_response">Não foi possível ler as informações da atualização.</string>
+    <string name="self_start_confirm_body">O aplicativo adiciona um segundo serviço de acessibilidade, que não lê nada da tela, mantém um pequeno serviço auxiliar em execução na central multimídia por meio do ADB e isenta o próprio aplicativo da economia de bateria para que o Android permita sua inicialização. O serviço auxiliar apenas aguarda o carro ser ligado ou o aplicativo ser encerrado à força (por exemplo, pela tela de aplicativos recentes) e, em seguida, inicia o aplicativo. Você pode desativar esse recurso nas Configurações a qualquer momento.</string>
+    <string name="self_start_failed">Não foi possível ativar. É necessário habilitar a depuração ADB nesta central multimídia e tocar em Permitir na mensagem do carro "Permitir depuração USB?".</string>
+    <string name="self_start_not_needed">Não é necessário enquanto a opção "Iniciar sem o acionamento da BYD" estiver ativada.</string>
+    <string name="setup_sum_self_start">Inicia sem o acionamento da BYD.</string>
+    <string name="self_start_service_label">BYD Assistant NG: inicialização</string>
+    <string name="self_start_service_description">Inicia o assistente somente após a inicialização da central multimídia ou quando o aplicativo é atualizado. Não processa eventos nem consegue ler a tela.</string>
+    <string name="standby_channel">Inicialização</string>
+    <string name="standby_text">Pronto para quando o carro for ligado</string>
+    <string name="setup_again_title">Executar a configuração novamente</string>
+    <string name="setup_again_desc">Refaça as etapas da configuração inicial. Tudo o que você deixar como está permanecerá inalterado.</string>
     <string name="update_err_no_space">Não há espaço livre suficiente para baixar a atualização.</string>
     <string name="update_err_download">O download falhou. Verifique a conexão e tente novamente.</string>
     <string name="update_err_corrupt">O arquivo baixado não corresponde ao arquivo publicado e foi descartado. Tente novamente.</string>
