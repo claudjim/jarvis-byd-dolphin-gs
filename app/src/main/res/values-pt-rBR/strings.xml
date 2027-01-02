@@ -152,6 +152,7 @@
     <string name="car_voice_keep">Manter o assistente da BYD</string>
     <string name="car_voice_also_off">Ao ativar esta opção, o assistente da BYD também será desativado.</string>
     <string name="car_voice_off">Desativado. O botão do microfone no volante fica reservado para este aplicativo. Você pode reativar o assistente original aqui.</string>
+    <string name="car_voice_off_setup">Desativado. O botão do microfone no volante fica disponível para este aplicativo. Você pode ativá-lo novamente nas Configurações.</string>
     <string name="car_voice_turn_off">Desativar</string>
     <string name="car_voice_turn_on">Reativar</string>
     <string name="car_voice_working">Processando…</string>
