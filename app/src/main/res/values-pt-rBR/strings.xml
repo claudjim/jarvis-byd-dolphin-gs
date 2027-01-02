@@ -198,6 +198,7 @@
     <string name="group_navigation">Navegação</string>
     <string name="navigation_app_title">Aplicativo de navegação</string>
     <string name="navigation_app_hint">O aplicativo de mapas que será aberto quando você pedir para traçar uma rota até algum lugar.</string>
+    <string name="navigation_app_automatic">Automático</string>
     <string name="vehicle_title">Controle do veículo</string>
     <string name="vehicle_desc">Permite que o assistente realmente opere os controles do carro, em vez de apenas falar sobre eles.</string>
     <string name="vehicle_warning_title">Ativar o controle do veículo?</string>
