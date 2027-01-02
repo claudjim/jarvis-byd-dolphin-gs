@@ -124,6 +124,16 @@
     <string name="language_indonesian">Indonésio</string>
     <string name="dialect_title">Dialeto árabe</string>
     <string name="dialect_hint">Define qual variante do árabe será falada nas respostas. A opção "Acompanhar meu jeito de falar" segue sua maneira de falar. A alteração entra em vigor na próxima conversa.</string>
+    <string name="navigation_app_automatic_now">Agora: %1$s</string>
+    <string name="navigation_app_none">Nenhum aplicativo de mapas deste carro consegue iniciar uma rota</string>
+    <string name="navigation_app_not_installed">Não está disponível neste carro no momento; por isso, a opção Automático será usada</string>
+    <string name="favorite_places_title">Lugares favoritos</string>
+    <string name="favorite_places_hint">Vá até um lugar pelo nome, como Casa ou Trabalho. O assistente reconhece apenas o nome; o endereço permanece no carro.</string>
+    <string name="favorite_place_new">Novo lugar</string>
+    <string name="favorite_place_edit">Editar lugar</string>
+    <string name="favorite_place_name">Nome</string>
+    <string name="favorite_place_destination">Endereço, local ou coordenadas</string>
+    <string name="favorite_place_use_car">Usar a localização atual do carro</string>
     <string name="dialect_match">Acompanhar meu jeito de falar</string>
     <string name="dialect_gulf">Árabe do Golfo</string>
     <string name="dialect_egyptian">Egípcio</string>
