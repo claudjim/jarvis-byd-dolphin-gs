@@ -229,6 +229,16 @@
     <string name="favorite_place_full">O número máximo de lugares que podem ser salvos é %1$d.</string>
     <string name="favorite_place_suggest_home">Casa</string>
     <string name="favorite_place_suggest_work">Trabalho</string>
+    <string name="live_limit_desc">Define por quanto tempo uma transmissão ao vivo pode continuar antes de ser encerrada automaticamente. Você também pode encerrá-la antes, pressionando novamente o botão do microfone.</string>
+    <string name="live_limit_1m">1 minuto</string>
+    <string name="live_limit_2m">2 minutos</string>
+    <string name="live_limit_5m">5 minutos</string>
+    <string name="live_limit_10m">10 minutos</string>
+    <string name="live_limit_30m">30 minutos</string>
+    <string name="self_start_section">Ou sem alterar essa opção</string>
+    <string name="self_start_title">Iniciar sem o acionamento da BYD</string>
+    <string name="self_start_desc">O assistente é iniciado após uma reinicialização, depois de uma atualização e sempre que o carro é ligado, mesmo quando a tela de inicialização automática o bloqueia. Ele também volta alguns segundos depois de ser encerrado à força, por exemplo, pela tela de aplicativos recentes.</string>
+    <string name="self_start_confirm_title">Iniciar sem o acionamento da BYD?</string>
     <string name="action_delete">Excluir</string>
     <string name="banner_saving_place">Salvando este lugar como %1$s</string>
     <string name="live_limit_title">Limite de tempo da transmissão ao vivo</string>
